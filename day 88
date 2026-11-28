@@ -1,0 +1,20 @@
+import java.util.Scanner;
+
+public class day88{
+
+    static void tampilkanNama(String nama) {
+        System.out.println("Nama saya adalah " + nama);
+    }
+
+    public static void main(String[] args) {
+
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Masukkan nama: ");
+        String nama = input.nextLine();
+
+        tampilkanNama(nama);
+
+        input.close();
+    }
+}
